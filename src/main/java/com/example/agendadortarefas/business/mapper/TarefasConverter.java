@@ -14,9 +14,9 @@ public interface TarefasConverter {
     @Mapping(source = "id", target = "id")
     TarefasEntity paraTarefasEntity(TarefasDTO dto);
 
-    TarefasDTO paraTarefasDTO(TarefasEntity entity);
+    TarefasDTO paraTarefasDTORecords(TarefasEntity entity);
 
     List<TarefasEntity> paraListaTarefasEntity(List<TarefasDTO> dtos);
 
-    List<TarefasDTO> paraListaTarefasDTO(List<TarefasEntity> entities);
+    List<TarefasDTO> paraListaTarefasDTORecords(List<TarefasEntity> entities);
 }
