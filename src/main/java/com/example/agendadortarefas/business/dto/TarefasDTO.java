@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
-public class TarefasDTORecords {
+public class TarefasDTO {
 
     private String id;
     private String nomeTarefa;
