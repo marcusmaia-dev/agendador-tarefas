@@ -2,7 +2,7 @@ package com.example.agendadortarefas.business.mapper;
 
 
 import com.example.agendadortarefas.Infrastructure.entity.TarefasEntity;
-import com.example.agendadortarefas.business.dto.TarefasDTORecords;
+import com.example.agendadortarefas.business.dto.TarefasDTO;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 
@@ -12,11 +12,11 @@ import java.util.List;
 public interface TarefasConverter {
 
     @Mapping(source = "id", target = "id")
-    TarefasEntity paraTarefasEntity(TarefasDTORecords dto);
+    TarefasEntity paraTarefasEntity(TarefasDTO dto);
 
-    TarefasDTORecords paraTarefasDTORecords(TarefasEntity entity);
+    TarefasDTO paraTarefasDTORecords(TarefasEntity entity);
 
-    List<TarefasEntity> paraListaTarefasEntity(List<TarefasDTORecords> dtos);
+    List<TarefasEntity> paraListaTarefasEntity(List<TarefasDTO> dtos);
 
-    List<TarefasDTORecords> paraListaTarefasDTORecords(List<TarefasEntity> entities);
+    List<TarefasDTO> paraListaTarefasDTORecords(List<TarefasEntity> entities);
 }
